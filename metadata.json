@@ -1,0 +1,6 @@
+{
+  "name": "KENZIE TECH AI SHORTS STUDIO V2",
+  "description": "Dual AI Shorts Studio with 12 independent anime 3D AI agents producing YouTube Shorts and Facebook Reels in parallel from a single click.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
